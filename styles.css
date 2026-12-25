@@ -1,0 +1,63 @@
+html {
+    --main-color : rgb(4,56,56);
+}
+body {
+    max-width : 800px;
+    margin-left : auto;
+    margin-right : auto;
+}
+h1 {
+    color : var(--main-color);
+    text-align : center;
+    font-family : sans-serif;
+}
+ul li {
+    margin : 0;
+    display : inline;
+}
+ul li a {
+    color : var(--main-color);
+    text-decoration : none;
+    font-weight : bold;
+    padding-left : 1em;
+    padding-right : 1em;
+    border : 2px solid var(--main-color);
+    border-top-left-radius : 0.5em;
+    border-top-right-radius : 0.5em;
+    opacity : 70%;
+}
+a.current {
+    opacity : 100%;
+    border-bottom: white;
+}
+a:hover {
+    opacity : 100%;
+}
+main {
+    border : 2px solid var(--main-color);
+    border-radius : 0.5em;
+    padding : 1.5em;
+}
+main h2 {
+    margin : 0px;
+    border-bottom : 2px dotted var(--main-color);
+}
+main a {
+    color : var(--main-color);
+    text-decoration : none;
+    font-weight : bold;
+    opacity : 70%;
+}
+main a:hover {
+    opacity : 100%;
+}
+footer {
+	margin-top: 2rem;
+	text-align: center;
+	padding: 1rem 0;
+	border-top: 1px dotted var(--main-color);
+}
+footer p {
+    font-size : 75%;
+    color : rgb(78,78,78);
+}
